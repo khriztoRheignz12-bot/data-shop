@@ -123,3 +123,7 @@ nav a:hover {
     font-size: 0.9rem;
   }
 }
+#price-preview {
+  font-weight: bold;
+  color: #0b5fd8;
+}
